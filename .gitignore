@@ -13,5 +13,5 @@ __pycache__/
 .DS_Store
 ~$*.docx
 release/
-paper/*.docx
+paper/*.py
 docs/*.md
